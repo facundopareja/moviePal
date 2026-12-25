@@ -293,6 +293,15 @@ wheels = [
 ]
 
 [[package]]
+name = "dirdotenv"
+version = "0.0.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/2f/eae3910fc5a1377b5e707c6f3f1cfe960242093b0d78094c212bbb945773/dirdotenv-0.0.3.tar.gz", hash = "sha256:2654d7fb0082d27eaf513b72eac782e8ede43a3fa3e685786a0d3ae859fa0a68", size = 102352, upload-time = "2025-12-16T15:21:23.023Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/00/f3/d838b95fa64828988332c7e888a22afc283a9062d429a6b7e7d268f8faf6/dirdotenv-0.0.3-py3-none-any.whl", hash = "sha256:64e8fec14570dc6cb6741c5825ce3ff4e40cff56ea5891f2699d6bb476fee424", size = 12512, upload-time = "2025-12-16T15:21:21.593Z" },
+]
+
+[[package]]
 name = "executing"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1401,6 +1410,7 @@ name = "rag-ai-project"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "dirdotenv" },
     { name = "jupyter" },
     { name = "kagglehub", extra = ["pandas-datasets"] },
     { name = "minsearch" },
@@ -1412,6 +1422,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "dirdotenv", specifier = ">=0.0.3" },
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "kagglehub", extras = ["pandas-dataset", "pandas-datasets"], specifier = ">=1.0.4" },
     { name = "minsearch", specifier = ">=0.2.0" },

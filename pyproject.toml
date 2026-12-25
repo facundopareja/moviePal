@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.15"
 dependencies = [
+    "dirdotenv>=0.0.3",
     "jupyter>=1.1.1",
     "kagglehub[pandas-dataset,pandas-datasets]>=1.0.4",
     "minsearch>=0.2.0",

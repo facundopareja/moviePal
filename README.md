@@ -14,10 +14,10 @@ The dataset was found in Kaggle and can be checked [here](https://www.kaggle.com
 
 ## Description
 
-Initially only a basic text-based search is implemented.
+Initially only a very basic text-based retrieval + generation is implemented.
 
-The movies dataset will be retrieved, chunked, parsed and stored in memory.
-The user can then make queries and get an answer.
+The movies dataset will be retrieved, parsed and stored in memory (chunking isn't really necessary so far)
+The user can then ask moviePal for movie suggestions based on a prompt.
 
 ## How to run
 
@@ -27,6 +27,7 @@ Then run the code inside the **retrieval** notebook.
 
 ## Next steps
 
+- Code should be neater.
 - The documents should be stored in a proper, production-grade vector database.
-- Vector search will be implemented.
+- Vector search will be implemented, retrieval is very poor so far.
 - A hybrid search will be applied to combine both results.
