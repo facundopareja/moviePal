@@ -12,5 +12,6 @@ wheels/
 # Environment files
 .env.*
 
-# Dataset
+# Dataset and model files
 movies.csv
+models/
