@@ -48,7 +48,7 @@ def download_embedding_model(repo, dest="models"):
             print(f"  exists {dst}")
 
 def download_dataset():
-    file_path = "movies.csv"
+    file_path = "src/rag_ai_project/movies.csv"
     if Path(file_path).is_file():
         print("Dataset is already present! No download required.")
     else:

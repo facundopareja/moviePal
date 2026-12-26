@@ -5,7 +5,7 @@ from pathlib import Path
 
 
 class Embedder:
-    def __init__(self, path="models/nomic-ai/nomic-embed-text-v1.5"):
+    def __init__(self, path="../../models/nomic-ai/nomic-embed-text-v1.5"):
         path = Path(path)
         tokenizer = Tokenizer.from_file(str(path / "tokenizer.json"))
         tokenizer.padding = Padding()

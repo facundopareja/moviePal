@@ -2,8 +2,8 @@ import pandas as pd
 
 
 
-def parse_dataset_to_json():
-    df = pd.read_csv("movies.csv")
+def parse_dataset_to_json(filepath):
+    df = pd.read_csv(filepath)
     df = df.fillna(value={
         "genres": "Unknown",
         "keywords": "Unknown",
