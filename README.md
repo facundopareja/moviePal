@@ -27,7 +27,7 @@ Then run the code inside the **retrieval** notebook.
 
 ## Next steps
 
-- Code should be neater.
-- The documents should be stored in a proper, production-grade vector database.
+- Document quality is not good enough, some reviews are needed for each movie.
 - Vector search will be implemented, retrieval is very poor so far.
 - A hybrid search will be applied to combine both results.
+- The documents should be stored in a proper, production-grade vector database.
